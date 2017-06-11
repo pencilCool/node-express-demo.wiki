@@ -9,7 +9,7 @@
 
 ## 逻辑测试
 
-支测JavaScript
+只测JavaScript
 
 
 ## 去毛
