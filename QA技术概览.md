@@ -4,7 +4,7 @@
 
 ## 跨页测试
 
-Zombie.js
+[Zombie.js](http://zombie.js.org/)
 
 
 ## 逻辑测试
